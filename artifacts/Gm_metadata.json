@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "gm",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Gm.sol": "Gm"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Gm.sol": {
+			"keccak256": "0xc953369716dc71bb5c35e830a38a4b425558d7d88602f82832ca60d8ebbff96d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ed220c18bcba8b4b843eee3d0989ef9860861d96d3fab6f97288de45d776f30a",
+				"dweb:/ipfs/QmarbW3Xpm5rUnSH81BGPsuwyWRNi9tBDD8HAQC75GbnpC"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.18+commit.87f61d96"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getMessage",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "newMessage",
+						"type": "string"
+					}
+				],
+				"name": "setMessage",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"MessageBottle.sol": "AccountMessage"
+		},
+		"evmVersion": "paris",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"MessageBottle.sol": {
+			"keccak256": "0x9646b35b2a4169e020e294c7eab8e57bda3cf3936bcf677441b02403f65f6ccd",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://15e613d37d0c6ca66d4b72f3cbb4991db1c46ef6bfe8d959135fa790e920de8a",
+				"dweb:/ipfs/QmWG2MhGLUVgmyCRVDWvhkZYX4EAQScEJRB2FsmMtr5hX3"
+			]
+		}
+	},
+	"version": 1
+}
